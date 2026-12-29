@@ -1,1 +1,1 @@
-web: python 3 server.py
+web: python3 server.py
